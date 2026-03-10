@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Urdu Creative Hub | Futuristic Dark</title>
+    <meta name="description" content="AI Creative Tools in Urdu - Futuristic Dark Mode">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-layer-group"></i></span>
+                <span class="logo-text">AI Urdu <span style="color:var(--accent-color); font-weight:400;">Creative Hub</span></span>
+            </div>
+            <nav class="nav">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#tools" class="nav-link">AI Tools</a>
+                <a href="/client-portal" class="nav-link">Portal</a>
+                <a href="#login" class="btn btn-primary" style="padding: 8px 20px;">Sign Up</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="en-text">AI</span> اردو تخلیقی مرکز
+                </h1>
+                <p class="hero-subtitle">مصنوعی ذہانت کے جدید اور طاقتور فیچرز کو اپنی زبان میں دریافت کریں۔ پرامپٹ جنریشن، ویڈیو ڈبنگ اور خطاطی کے شاندار تجربات کے لیے ایک کلاؤڈ بیسڈ پریمیم پلیٹ فارم۔</p>
+                <div class="hero-actions">
+                    <a href="#tools" class="btn btn-primary">آغاز کریں <i class="fa-solid fa-arrow-left"></i></a>
+                    <a href="#features" class="btn btn-outline">مزید جانیں</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="/assets/img/brain.png" alt="Futuristic AI Brain Hologram">
+            </div>
+        </div>
+    </section>
+
+    <!-- Features 'Glassmorphism' Grid -->
+    <section id="features" class="features-container container">
+        <h2 class="features-title">Features <span>'Glassmorphism'</span></h2>
+        
+        <div class="features-grid">
+            <div class="feature-card" onclick="document.getElementById('prompt-gen').scrollIntoView({behavior: 'smooth'})">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <h3 class="en-text">AI Image Prompt</h3>
+                <p>اردو تحریر سے انگلش پرامپٹ</p>
+                <a href="#prompt-gen" class="card-link en-text">Learn More &rarr;</a>
+            </div>
+            
+            <div class="feature-card" onclick="document.getElementById('dubbing').scrollIntoView({behavior: 'smooth'})">
+                <i class="fa-solid fa-microphone-lines"></i>
+                <h3 class="en-text">Video Dubbing</h3>
+                <p>کسی بھی زبان کو اردو میں بدلیں</p>
+                <a href="#dubbing" class="card-link en-text">Learn More &rarr;</a>
+            </div>
+            
+            <div class="feature-card">
+                <i class="fa-solid fa-pen-nib"></i>
+                <h3 class="en-text">Urdu Content</h3>
+                <p>تخلیقی مضامین اور مواد</p>
+                <a href="#" class="card-link en-text">Learn More &rarr;</a>
+            </div>
+            
+            <div class="feature-card" onclick="document.getElementById('calligraphy').scrollIntoView({behavior: 'smooth'})">
+                <i class="fa-brands fa-artstation"></i>
+                <h3 class="en-text">Calligraphy AI</h3>
+                <p>خطاطی کے شاندار فن پارے</p>
+                <a href="#calligraphy" class="card-link en-text">Learn More &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Tools Area -->
+    <section id="tools">
+        
+        <!-- Tool 1: Prompt Generator -->
+        <div id="prompt-gen" class="tool-section">
+            <div class="container">
+                <div class="tool-wrapper">
+                    <div class="tool-info">
+                        <h2><i class="fa-solid fa-terminal" style="color:var(--accent-color)"></i> پرامپٹ جنریٹر</h2>
+                        <p>اردو میں تصورات بیان کریں اور AI اسے Midjourney یا DALL-E کے لیے ایک ہائی-ریزولوشن، پروفیشنل انگلش پرامپٹ میں تبدیل کر دے گا۔</p>
+                    </div>
+                    <div class="tool-interface">
+                        <div class="mb-3">
+                            <label>اردو میں تصویر کی تفصیل لکھیں:</label>
+                            <textarea id="urdu-input" placeholder="مثال: ایک مستقبل کا شہر جہاں نیون لائٹس اڑتی ہوئی گاڑیوں کو روشن کر رہی ہوں..."></textarea>
+                        </div>
+                        <button id="generate-prompt-btn" class="btn btn-primary w-100 mb-4">
+                            جنریٹ پرامپٹ <i class="fa-solid fa-bolt"></i>
+                        </button>
+                        <div class="output-group" id="prompt-output-group">
+                            <label>انگلش پرامپٹ (نتیجہ):</label>
+                            <div class="result-box">
+                                <p id="english-output" style="color:rgba(255,255,255,0.4)">Output Window...</p>
+                                <button id="copy-prompt-btn" class="btn btn-outline" style="position: absolute; top: 10px; right: 10px; padding: 5px 10px; font-size: 0.8rem;">Copy</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tool 2: Video Dubbing -->
+        <div id="dubbing" class="tool-section">
+            <div class="container">
+                <div class="tool-wrapper" style="direction: ltr;">
+                    <div class="tool-info" style="direction: rtl;">
+                        <h2><i class="fa-solid fa-photo-film" style="color:var(--accent-color)"></i> ویڈیو ڈبنگ اسٹوڈیو</h2>
+                        <p>ویڈیو اپلوڈ کریں اور ElevenLabs کی جدید ٹیکنالوجی سے کسی بھی زبان کی ویڈیو کو قدرتی اردو آوازوں میں منتقل کریں۔</p>
+                    </div>
+                    <div class="tool-interface" style="direction: rtl;">
+                        <div class="upload-area mb-4" id="upload-area">
+                            <i class="fa-solid fa-cloud-arrow-up" style="font-size:3rem; color:var(--primary-glow); margin-bottom:15px;"></i>
+                            <h3 class="en-text">Upload Source Video</h3>
+                            <p class="en-text" style="color:var(--text-muted); font-size: 0.85rem;">MP4, MOV up to 50MB</p>
+                            <input type="file" id="video-file" accept="video/*" hidden>
+                        </div>
+                        <div class="mb-4">
+                            <label>آواز کا انتخاب:</label>
+                            <select class="custom-select">
+                                <option>پروفیشنل مردانہ (AI Studio M)</option>
+                                <option>نرم زنانہ (AI Studio F)</option>
+                            </select>
+                        </div>
+                        <button id="dub-video-btn" class="btn btn-primary w-100">
+                            ویڈیو ڈب کریں <i class="fa-solid fa-play"></i>
+                        </button>
+                        <div class="progress-container mt-4" id="dub-progress" style="display:none; align-items:center; gap:15px; margin-top:20px;">
+                            <div style="flex-grow:1; height:6px; background:rgba(255,255,255,0.1); border-radius:3px; overflow:hidden;">
+                                <div class="progress-fill" style="height:100%; background:var(--accent-color); width:0%; transition: width 0.3s ease;"></div>
+                            </div>
+                            <span class="progress-text en-text" style="color:var(--accent-color); font-weight:bold;">0%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tool 3: Calligraphy -->
+        <div id="calligraphy" class="tool-section">
+            <div class="container">
+                <div class="tool-wrapper">
+                    <div class="tool-info">
+                        <h2><i class="fa-solid fa-bezier-curve" style="color:var(--accent-color)"></i> خطاطی جنریٹر</h2>
+                        <p>اردو خطاطی کو مصنوعی ذہانت کے ذریعے نئے زاویوں میں ڈھالیں۔ اپنا نام یا جملہ لکھیں اور کلاسک یا جدید تھری ڈی آرٹ بنائیں۔</p>
+                    </div>
+                    <div class="tool-interface">
+                        <div class="mb-4">
+                            <label>محورِ خطاطی (کیا لکھنا ہے؟):</label>
+                            <input type="text" id="calligraphy-input" placeholder="مثال: عشق، پرواز، حقیقت..." class="form-control">
+                        </div>
+                        <button id="generate-cal-btn" class="btn btn-primary w-100">
+                            جنریٹ کریں <i class="fa-solid fa-fingerprint"></i>
+                        </button>
+                        <div class="mt-4" id="cal-output" style="margin-top: 30px; width: 100%; height: 250px; background: rgba(0,0,0,0.4); border-radius: var(--radius-md); border: 1px dashed rgba(0, 210, 255, 0.3); display: flex; align-items: center; justify-content: center; overflow: hidden;">
+                            <div style="text-align: center; color: rgba(255,255,255,0.3);">
+                                <i class="fa-regular fa-image" style="font-size: 2.5rem; margin-bottom: 10px;"></i>
+                                <span style="display:block;" class="en-text">Preview Area</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer style="border-top: 1px solid rgba(0,210,255,0.1); padding: 40px 0 20px; text-align: center; background: rgba(0,0,0,0.3);">
+        <div class="container">
+            <p class="en-text" style="color: var(--text-muted); font-size: 0.9rem;">&copy; 2026 AI Urdu Creative Hub. All systems active.</p>
+        </div>
+    </footer>
+
+    <script src="/assets/js/ai-api-hub.js"></script>
+    <script src="/assets/js/script.js"></script>
+</body>
+</html>
